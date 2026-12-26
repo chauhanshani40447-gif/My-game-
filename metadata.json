@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia: Sunstone Quest",
+  "description": "A sunlit 3D action-adventure platformer with five handcrafted worlds, responsive touch and keyboard controls, dynamic combat, upgrades, daily rewards, and offline progress saving.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
